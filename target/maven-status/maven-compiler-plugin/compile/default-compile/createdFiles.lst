@@ -1,0 +1,7 @@
+automation/PageObjects/LaunchingPage.class
+automation/PageObjects/CheckoutPage.class
+automation/abstractmethod/AbstractComponents.class
+automation/PageObjects/ProductCataloguePage.class
+automation/PageObjects/CartPage.class
+automation/PageObjects/ConfirmationPage.class
+automation/PageObjects/OrderPage.class
